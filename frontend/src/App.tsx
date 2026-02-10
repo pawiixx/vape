@@ -1,12 +1,9 @@
-import './App.css'
-import Header from './Components/Header'
-
+import { useState } from 'react'
+import {Button} from "flowbite-react"
 function App() {
 
   return (
-    <>
-      <Header></Header>
-    </>
+    <Button>click</Button>
   )
 }
 
